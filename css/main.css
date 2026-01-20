@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css?family=Muli&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Muli', sans-serif;
+    overflow: hidden;
+    margin: 0;
+    background-color: #111;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.header {
+    height: 5vh;
+    display: grid;
+    align-items: center;
+    grid-template-columns: 45% 55%;
+}
+
+.logo {
+    width: 40px;
+    cursor: pointer;
+    position: relative;
+    left: 20%;
+    top: 5px;
+}
+
+.header-nav {
+    display: flex;
+    justify-content: flex-start;
+    position: relative;
+}
+
+ul {
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+li {
+    list-style-type: none;
+    color: floralwhite;
+    margin: 0 10px;
+    cursor: pointer;
+    font-family: 'Muli', sans-serif;
+    font-weight: bold;
+}
+
+.first-li {
+    margin-left: 0;
+}
+
+a {
+    text-decoration: none;
+    color: floralwhite;
+}
+
+.container {
+    display: flex;
+    width: 100%;
+}
+
+.slide {
+    height: 90vh;
+    border-radius: 20px;
+    margin: 10px;
+    cursor: pointer;
+    color: #fff;
+    flex: 1;
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    position: relative;
+    transition: all 500ms ease-in-out;
+}
+
+.slide h3 {
+    position: absolute;
+    font-style: 24px;
+    bottom: 20px;
+    left: 20px;
+    margin: 0;
+    opacity: 0;
+}
+
+.slide.active {
+    flex: 10;
+}
+
+.slide.active h3 {
+    opacity: 1;
+    transition: opacity 0.3s ease-in 0.4s;
+}
